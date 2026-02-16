@@ -3,7 +3,7 @@
 **Last updated:** February 1, 2025
 **App Version:** 1.0.0
 **App Name:** Remote Controller LG Smart TV
-**Developer:** CanDev
+**Developer:** Ahmet Can Öztürk
 
 ---
 
@@ -314,7 +314,7 @@ If you are a resident of the European Union or European Economic Area:
 
 ### 13.3 Data Protection Officer
 
-For GDPR-related inquiries, contact us at support@candev.com
+For GDPR-related inquiries, contact us at ahmetcanozturk8@gmail.com
 
 ---
 
@@ -334,11 +334,11 @@ Continued use of the App after changes constitutes acceptance of the new policy.
 
 If you have questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact:
 
-**CanDev**
-Email: support@candev.com
+**Ahmet Can Öztürk**
+Email: ahmetcanozturk8@gmail.com
 App Store: [App Store Link]
 
-**Data Protection Contact (GDPR):** support@candev.com
+**Data Protection Contact (GDPR):** ahmetcanozturk8@gmail.com
 
 **Response Time:** We will respond to your inquiry within 30 days.
 

@@ -7,7 +7,7 @@
 
 By downloading, installing, or using the "Remote Controller LG Smart TV" mobile application ("App", "Service", or "we"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not download or use the App.
 
-These Terms constitute a legally binding agreement between you ("User", "you", or "your") and CanDev ("Developer", "we", "us", or "our").
+These Terms constitute a legally binding agreement between you ("User", "you", or "your") and Ahmet Can Öztürk ("Developer", "we", "us", or "our").
 
 ## 2. Description of Service
 
@@ -69,7 +69,7 @@ As a condition of using the App, you agree to:
 
 ### 6.1 Our Rights
 
-The App, including all content, features, and functionality, is owned by CanDev and is protected by copyright, trademark, and other intellectual property laws.
+The App, including all content, features, and functionality, is owned by Ahmet Can Öztürk and is protected by copyright, trademark, and other intellectual property laws.
 
 ### 6.2 Third-Party Rights
 
@@ -162,7 +162,7 @@ The App is a consumer remote control tool. It is not intended for professional o
 
 ## 11. Limitation of Liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL CANDEV BE LIABLE FOR:
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL AHMET CAN ÖZTÜRK BE LIABLE FOR:
 
 1. **Indirect Damages:** Any indirect, incidental, special, consequential, or punitive damages
 2. **Lost Data:** Loss of data, TV settings, or preferences
@@ -174,7 +174,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL CANDEV BE L
 
 ## 12. Indemnification
 
-You agree to indemnify, defend, and hold harmless CanDev and its officers, directors, employees, and agents from and against any claims, damages, losses, liabilities, and expenses (including attorneys' fees) arising out of or related to:
+You agree to indemnify, defend, and hold harmless Ahmet Can Öztürk and his officers, directors, employees, and agents from and against any claims, damages, losses, liabilities, and expenses (including attorneys' fees) arising out of or related to:
 
 1. Your use of the App
 2. Your violation of these Terms
@@ -256,14 +256,14 @@ If any provision of these Terms is found to be unenforceable, the remaining prov
 
 ## 19. Entire Agreement
 
-These Terms, together with our Privacy Policy, constitute the entire agreement between you and CanDev regarding the App.
+These Terms, together with our Privacy Policy, constitute the entire agreement between you and Ahmet Can Öztürk regarding the App.
 
 ## 20. Contact Information
 
 For questions about these Terms, please contact:
 
-**CanDev**
-Email: support@candev.com
+**Ahmet Can Öztürk**
+Email: ahmetcanozturk8@gmail.com
 App Store: [App Store Link]
 
 ---
