@@ -1,19 +1,19 @@
 # Privacy Policy
 
-**Last updated:** February 1, 2025
+**Last updated:** December 22, 2026
 **App Version:** 1.0.0
-**App Name:** Remote Controller LG Smart TV
+**App Name:** Sofamote
 **Developer:** Ahmet Can Öztürk
 
 ---
 
 ## 1. Introduction
 
-Welcome to "Remote Controller LG Smart TV" (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App.
+Welcome to "Sofamote" (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App.
 
 By downloading and using the App, you agree to the terms of this Privacy Policy. If you do not agree with these terms, please do not use the App.
 
-**Effective Date:** This Privacy Policy is effective as of February 1, 2025.
+**Effective Date:** This Privacy Policy is effective as of December 22, 2026.
 
 ---
 
@@ -38,12 +38,12 @@ The following data is collected and stored **locally on your device only** and i
 | Data Type               | Purpose              | Storage Location                 | Transmitted to Our Servers |
 | ----------------------- | -------------------- | -------------------------------- | -------------------------- |
 | TV IP Address           | Connect to your TV   | Local device (GetStorage)        | **NO**                     |
-| TV Pairing Key (WebOS)  | Authenticate with TV | Local device (GetStorage)        | **NO**                     |
-| TV Session ID (NetCast) | Authenticate with TV | Local device (GetStorage)        | **NO**                     |
+| TV Pairing Key          | Authenticate with TV | Local device (GetStorage)        | **NO**                     |
+| TV Session ID           | Authenticate with TV | Local device (GetStorage)        | **NO**                     |
 | TV Name/Label           | Identify your TV     | Local device (GetStorage)        | **NO**                     |
 | App Settings            | User preferences     | Local device (SharedPreferences) | **NO**                     |
 
-**IMPORTANT:** This data is used solely to facilitate communication between your mobile device and your LG TV on your local WiFi network. It never leaves your device.
+**IMPORTANT:** This data is used solely to facilitate communication between your mobile device and your TV on your local WiFi network. It never leaves your device.
 
 ### 2.3 Automatically Collected Information
 
@@ -155,7 +155,7 @@ We implement reasonable security measures to protect your information:
 
 ### 5.2 Data in Transit
 
-- TV communication uses LG's standard protocols (WebOS SSAP, NetCast ROAP)
+- TV communication uses the TV's own local network protocols
 - Local network communication only (not over the internet)
 
 ### 5.3 Limitation
@@ -164,15 +164,11 @@ While we strive to protect your data, no method of transmission over the interne
 
 ---
 
-## 6. LG Trademark Disclaimer
+## 6. Independence Disclaimer
 
-**This App is NOT affiliated with, endorsed by, sponsored by, or specifically approved by LG Electronics Inc.**
+**Sofamote is an independent app. It is not affiliated with, endorsed by or sponsored by any TV manufacturer.**
 
-LG, WebOS, NetCast, and all related LG trademarks are the property of LG Electronics Inc. All other trademarks are the property of their respective owners.
-
-This App is an independent, third-party remote control application designed to work with LG TVs that support WebOS or NetCast protocols. We do not have any official relationship with LG Electronics.
-
----
+All trademarks are the property of their respective owners.
 
 ## 7. Your Rights and Choices
 
@@ -244,14 +240,14 @@ Your data may be transferred to and processed in countries other than your count
 
 The App requires local network access permission to:
 
-- **Discover TVs:** Scan your WiFi network for LG TVs
+- **Discover TVs:** Scan your WiFi network for compatible TVs
 - **Connect to TVs:** Establish communication with your TV
 - **Send Commands:** Transmit remote control commands
 
 ### 10.2 How Network Access Works
 
 ```
-Your Phone → WiFi Router → LG TV (Local Network Only)
+Your Phone → WiFi Router → TV (Local Network Only)
 ```
 
 **The App does NOT:**
@@ -369,10 +365,10 @@ You have the right to lodge a complaint with a supervisory authority if you beli
 | **International Transfers**                | Yes (Google, RevenueCat)                                    |
 | **Data Retention**                         | Until app uninstalled (local), 26 months (analytics)        |
 | **User Rights**                            | Access, Delete, Opt-out, Portability                        |
-| **LG Affiliation**                         | **None - Independent third-party app**                      |
+| **TV Manufacturer Affiliation**            | **None - Independent third-party app**                      |
 
 ---
 
-**Last Updated:** February 1, 2025
+**Last Updated:** December 22, 2026
 
-**By using "Remote Controller LG Smart TV," you acknowledge that you have read, understood, and agree to this Privacy Policy.**
+**By using "Sofamote," you acknowledge that you have read, understood, and agree to this Privacy Policy.**
