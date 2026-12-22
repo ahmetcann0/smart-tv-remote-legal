@@ -1,33 +1,29 @@
 # Terms of Service
 
-**Last updated:** February 1, 2025
+**Last updated:** December 22, 2026
 **App Version:** 1.0.0
 
 ## 1. Acceptance of Terms
 
-By downloading, installing, or using the "Remote Controller LG Smart TV" mobile application ("App", "Service", or "we"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not download or use the App.
+By downloading, installing, or using the "Sofamote" mobile application ("App", "Service", or "we"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not download or use the App.
 
 These Terms constitute a legally binding agreement between you ("User", "you", or "your") and Ahmet Can Öztürk ("Developer", "we", "us", or "our").
 
 ## 2. Description of Service
 
-The App is a remote control application that allows users to control their LG Smart TVs over a local WiFi network. The App supports:
+The App is a remote control application that allows users to control compatible smart TVs over a local WiFi network. The App supports:
 
-- LG WebOS TVs (manufactured 2014 and later)
-- LG NetCast TVs (manufactured 2012-2013)
 - TV discovery via local network
 - Remote control functionality (D-Pad, volume, channels, etc.)
 - Premium features with in-app purchase
 
-**Important:** The App requires your LG TV and mobile device to be connected to the same WiFi network.
+**Important:** The App requires your TV and mobile device to be connected to the same WiFi network.
 
-## 3. LG Trademark Disclaimer
+## 3. Independence Disclaimer
 
-**This App is NOT affiliated with, endorsed by, sponsored by, or specifically approved by LG Electronics Inc.**
+**Sofamote is an independent app. It is not affiliated with, endorsed by or sponsored by any TV manufacturer.**
 
-LG, WebOS, NetCast, and all related LG trademarks are the property of LG Electronics Inc. All other trademarks are the property of their respective owners.
-
-This App is an independent, third-party remote control application designed to work with LG TVs that support WebOS or NetCast protocols. We do not have any official relationship with LG Electronics.
+All trademarks are the property of their respective owners.
 
 ## 4. Requirements and Eligibility
 
@@ -35,7 +31,7 @@ This App is an independent, third-party remote control application designed to w
 
 - iOS 13.0 or later / Android 8.0 (API level 26) or later
 - Local WiFi network connection
-- Compatible LG TV (WebOS 2014+ or NetCast 2012-2013)
+- Compatible smart TV
 
 ### 4.2 Eligibility
 
@@ -45,7 +41,7 @@ You must be at least 13 years old to use this App. By using the App, you represe
 
 The App requires local network access permission to:
 
-- Discover LG TVs on your WiFi network
+- Discover compatible TVs on your WiFi network
 - Establish communication with your TV
 - Send remote control commands
 
@@ -144,7 +140,7 @@ THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, E
 
 We do not guarantee that:
 
-- Your specific LG TV model will be compatible
+- Your specific TV model will be compatible
 - All features will work with all TV models
 - TV firmware updates will not affect functionality
 
@@ -167,7 +163,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL AHMET CAN �
 1. **Indirect Damages:** Any indirect, incidental, special, consequential, or punitive damages
 2. **Lost Data:** Loss of data, TV settings, or preferences
 3. **Device Damage:** Any damage to your mobile device, TV, or network equipment
-4. **TV Malfunction:** Any malfunction or issues with your LG TV
+4. **TV Malfunction:** Any malfunction or issues with your TV
 5. **Service Interruption:** Any interruption or cessation of the App service
 
 **Total Liability:** Our total liability shall not exceed the amount you paid for the App (if any). This limitation applies to all causes of action.
@@ -268,6 +264,6 @@ App Store: [App Store Link]
 
 ---
 
-**By using "Remote Controller LG Smart TV," you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**
+**By using "Sofamote," you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**
 
-**Last Updated:** February 1, 2025
+**Last Updated:** December 22, 2026
